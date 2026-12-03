@@ -56,6 +56,16 @@ footer a {
     gap: 1rem;
 }
 
+
+button{
+    padding: 9px;
+    margin-bottom: 10px;
+    background-color: #7495f0d1;
+    border-radius: 15px;
+    border: none;
+}
+
+
 a:focus-visible {
     outline: 3px solid #f59e0b;
     outline-offset: 3px;

@@ -6,6 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Ian Gathua</title>
         <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
     </head>
 
     <body>
@@ -18,14 +19,17 @@
         <main>
 
             <section>
+                
                 <h2>What I aspire to build</h2>
                 <p>I want to build modern digital tools that solve real-world problems and make everyday life easier.</p>
                 <h3>Technologies I want to learn</h3>
-                <ol class="technology-list">
-                    <li>React.js</li>
-                    <li>Python</li>
-                    <li>Flask</li>
-                </ol>
+                <div>
+                    <button id="show-all" type="button">All</button>
+                    <button id="show-frontend" type="button">Frontend</button>
+                    <button id="show-backend" type="button">Backend</button>
+                </div>
+                <ol id="technology-list" class="technology-list"></ol>
+                
             </section>
 
             <section>
@@ -53,7 +57,16 @@
 
             <section>
                 <h2>Currently learning</h2>
-                <p>I am currently learning Software Development and its different technologies to achieve certain goals.</p>
+                <button id="toggle-learning" type="button">Show details</button><br>
+                <p id="learning-details" hidden>
+                    I am currently learning Software Development and its different technologies to achieve certain goals.
+                </p>
+                <label for="visitor-name">Your Name</label>
+                <input id="visitor-name" type="text" />
+                <button id="greet-button" type="button">Say Hello</button>
+                <button id="clear-greeting" type="button">Clear</button>
+                <p id="greeting" aria-live="polite"></p>
+
             </section>
 
         </main>
